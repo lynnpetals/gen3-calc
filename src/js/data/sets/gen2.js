@@ -409,7 +409,7 @@ var SETDEX_GSC = {
     "UU Offensive Utility": {"item":"Leftovers","moves":["Hypnosis","Psychic","Thunder","Explosion"]}
   },
   "Onix": {
-    "PU Defensive": {"moves":["Rock Slide","Earthquake","Explosion","Roar"]}
+    "PU Defensive": {"item":"Leftovers","moves":["Rock Slide","Earthquake","Explosion","Roar"]}
   },
   "Drowzee": {
     "PU Defensive": {"item":"Leftovers","moves":["Psychic","Thunder Wave","Rest","Sleep Talk"]}
