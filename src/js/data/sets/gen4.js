@@ -2311,6 +2311,7 @@ var SETDEX_DPP = {
   "Abomasnow": {
     "OU Leech Seed": {"ability":"Snow Warning","item":"Leftovers","nature":"Adamant","evs":{"hp":252,"at":252,"sd":4},"moves":["Leech Seed","Protect","Wood Hammer","Ice Shard"]},
     "OU All-out Attacker": {"ability":"Snow Warning","item":"Leftovers","nature":"Lonely","evs":{"at":252,"sa":172,"sp":84},"moves":["Wood Hammer","Blizzard","Ice Shard","Earthquake"]},
+    "VGC 2010 Bulky Attacker": {"level":50,"ability":"Snow Warning","item":"Sitrus Berry","nature":"Quiet","ivs":{"sp":0},"evs":{"hp":252,"at":4,"sa":252},"moves":["Blizzard","Grass Knot","Ice Shard","Protect"]},
     "Doubles OU Showdown Usage": {"ability":"Snow Warning","item":"Choice Scarf","nature":"Hasty","evs":{"hp":28,"sa":252,"sp":228},"moves":["Blizzard","Wood Hammer","Protect","Leech Seed"]}
   },
   "Weavile": {
